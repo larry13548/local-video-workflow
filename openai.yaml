@@ -1,0 +1,4 @@
+interface:
+  display_name: "本地视频制作工作流"
+  short_description: "用本地时间线组织旁白与镜头，定位局部改动，检查成片质量"
+  default_prompt: "用 $local-video-workflow 找出这条片子中一句旁白跨过的镜头，再检查黑场、静帧和响度。"
