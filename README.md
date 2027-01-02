@@ -8,17 +8,17 @@
 
 ## 02　核心问题
 
-- **改了一句旁白，哪些镜头要跟着看？** 一句话从站台说到车窗，只看字幕起点会漏掉后一镜。
-- **删掉一段，后面还对得上吗？** 画面缩短了，字幕、音乐和章节标记可能还留在原位。
+- **改了一句旁白，哪些镜头要跟着看？** 只看字幕起点，容易漏掉后半句话覆盖的镜头。
+- **删掉一段，后面还对得上吗？** 画面剪短了，字幕、音乐和章节标记可能还在原位。
 - **导出后，哪里值得再看一遍？** 逐段找黑场和意外定格很费时间，响度和峰值也需要实测。
 
 ## 03　解决方案
 
-| 制作环节 | 具体做法 | 输出 |
+| 使用场景 | 具体做法 | 输出 |
 | :--- | :--- | :--- |
-| **定位改动** | [对照字幕和镜头表](scripts/map_cuts.py)，找出一句话跨过的切点 | CSV 镜号与切点表 |
-| **局部重剪** | 按[验收指南](references/revision.md)复看相邻镜头、转场和声音，核对后续时码 | 修改与复看清单 |
-| **成片检查** | [检测黑场和静帧](scripts/check_video.py)，测量综合响度与真峰值 | JSON 检测报告 |
+| **改动一句旁白** | [对照字幕和镜头表](scripts/map_cuts.py)，找出句内切点 | CSV 镜号与切点表 |
+| **删掉一段画面** | 按[验收指南](references/revision.md)核对转场、声音和后续时码 | 修改与复看清单 |
+| **检查导出成片** | [检测黑场和静帧](scripts/check_video.py)，测量响度与真峰值 | JSON 检测报告 |
 
 ### 看一个 8 秒的例子
 
@@ -29,8 +29,8 @@
 修改这句时，连看 **V01 和 V02**，听清尾音落在哪里，再决定是否移动剪点。
 
 <p align="center">
-  <a href="https://github.com/larry13548/local-video-workflow/archive/refs/heads/main.zip"><strong>下载完整 Skill</strong></a>　·　
-  <a href="SKILL.md">阅读八步工作流</a>　·　
+  <a href="https://github.com/larry13548/local-video-workflow/archive/refs/heads/main.zip"><strong>下载 Skill</strong></a> &nbsp;·&nbsp;
+  <a href="SKILL.md">八步流程</a> &nbsp;·&nbsp;
   <a href="https://github.com/larry13548/local-video-workflow/releases">版本记录</a>
 </p>
 
